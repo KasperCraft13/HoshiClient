@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "hoshi",
+  "version": "1.0.0",
+  "name": "HoshiClient",
+  "description": "HoshiClient - client-side modules, visual tools and configuration",
+  "authors": [
+    "Axion"
+  ],
+  "license": "ARR",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hoshi.HoshiClient",
+      "com.hoshi.ZmiankiInit",
+      "com.hoshi.PatchInit",
+      "com.hoshi.ConfigInit",
+      "com.hoshi.ExtraInit",
+      "com.hoshi.EscapeInit",
+      "com.hoshi.NameProtectInit",
+      "com.hoshi.HoshiCommands"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "hoshi.client.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "hoshi-np.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

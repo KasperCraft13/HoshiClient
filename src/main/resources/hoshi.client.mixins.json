@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.hoshi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BlockRenderMixin",
+    "NoFriendMixin",
+    "CameraMixin",
+    "InputMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "hoshi-client-refmap.json"
+}

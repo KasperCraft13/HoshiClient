@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "com/hoshi/mixin/BlockRenderMixin": {
+      "renderBlock": "Lnet/minecraft/class_776;method_3355(Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_1920;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;)V"
+    },
+    "com/hoshi/mixin/NoFriendMixin": {
+      "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V"
+    },
+    "com/hoshi/mixin/CameraMixin": {
+      "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1922;Lnet/minecraft/class_1297;ZZF)V"
+    },
+    "com/hoshi/mixin/InputMixin": {
+      "tick": "Lnet/minecraft/class_743;method_3129()V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/hoshi/mixin/BlockRenderMixin": {
+        "renderBlock": "Lnet/minecraft/class_776;method_3355(Lnet/minecraft/class_2680;Lnet/minecraft/class_2338;Lnet/minecraft/class_1920;Lnet/minecraft/class_4587;Lnet/minecraft/class_4588;ZLnet/minecraft/class_5819;)V"
+      },
+      "com/hoshi/mixin/NoFriendMixin": {
+        "attackEntity": "Lnet/minecraft/class_636;method_2918(Lnet/minecraft/class_1657;Lnet/minecraft/class_1297;)V"
+      },
+      "com/hoshi/mixin/CameraMixin": {
+        "update": "Lnet/minecraft/class_4184;method_19321(Lnet/minecraft/class_1922;Lnet/minecraft/class_1297;ZZF)V"
+      },
+      "com/hoshi/mixin/InputMixin": {
+        "tick": "Lnet/minecraft/class_743;method_3129()V"
+      }
+    }
+  }
+}
